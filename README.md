@@ -9,13 +9,13 @@
 <p>Built with Kotlin, Jetpack Compose, and Room (SQLite) for daily expense logging without accounts, cloud sync, or bank APIs.</p>
 
 <p>
-  <img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024--35)-000000?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+" />
-  <img src="https://img.shields.io/badge/Kotlin-2.0.21-000000?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin 2.0.21" />
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-000000?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/Room-2.6.1-000000?style=for-the-badge&logo=sqlite&logoColor=white" alt="Room 2.6.1" />
+  <a href="https://developer.android.com"><img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024--35)-000000?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+" /></a>
+  <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-2.0.21-000000?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin 2.0.21" /></a>
+  <a href="https://developer.android.com/jetpack/compose"><img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-000000?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" /></a>
+  <a href="https://developer.android.com/training/data-storage/room"><img src="https://img.shields.io/badge/Room-2.6.1-000000?style=for-the-badge&logo=sqlite&logoColor=white" alt="Room 2.6.1" /></a>
   <img src="https://img.shields.io/badge/Network-Offline-000000?style=for-the-badge&logo=airplane&logoColor=white" alt="Offline" />
-  <img src="https://img.shields.io/badge/License-All_Rights_Reserved-000000?style=for-the-badge&logo=shield&logoColor=white" alt="All Rights Reserved" />
-  <img src="https://img.shields.io/badge/Language-EN_%7C_ID-000000?style=for-the-badge&logo=googletranslate&logoColor=white" alt="English & Indonesia" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-All_Rights_Reserved-000000?style=for-the-badge&logo=shield&logoColor=white" alt="All Rights Reserved" /></a>
+  <img src="https://img.shields.io/badge/Language-EN_%7C_ID-000000?style=for-the-badge&logo=googletranslate&logoColor=white" alt="English &amp; Indonesia" />
 </p>
 
 <p>
