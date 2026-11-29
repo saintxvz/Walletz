@@ -22,7 +22,11 @@
   <a href="https://github.com/saintxvz/Walletz/releases/tag/v.1.2">
     <img src="https://img.shields.io/badge/Download-v1.2.0_Release-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" alt="Download" />
   </a>
+  <a href="https://www.virustotal.com/gui/file/<88101b193b457d386a272c178f88788f5473dae2e15ab089741da616a230808f>">
+    <img src="https://img.shields.io/badge/VirusTotal-0%2F68_detections-000000?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal scan" />
+  </a>
 </p>
+
 
 <br/>
 
