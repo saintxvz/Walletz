@@ -15,6 +15,7 @@
   <img src="https://img.shields.io/badge/Room-2.6.1-000000?style=for-the-badge&logo=sqlite&logoColor=white" alt="Room 2.6.1" />
   <img src="https://img.shields.io/badge/Network-Offline-000000?style=for-the-badge&logo=airplane&logoColor=white" alt="Offline" />
   <img src="https://img.shields.io/badge/License-All_Rights_Reserved-000000?style=for-the-badge&logo=shield&logoColor=white" alt="All Rights Reserved" />
+  <img src="https://img.shields.io/badge/Language-English_%26_Indonesia-000000?style=for-the-badge&logo=googletranslate&logoColor=white" alt="English & Indonesia" />
 </p>
 
 <p>
@@ -45,6 +46,7 @@
 | **Needs & Swipe Actions** | Planned expense checklist that auto-logs when checked off, plus swipe-to-delete with confirmation and undo. |
 | **Category Summary** | Donut chart and per-category breakdown excluding internal transfers and balance adjustments. |
 | **CSV Export & Import** | Multi-section UTF-8 CSV backup with formula sanitization and automatic local pre-import snapshots, also .DOCX export. |
+| **Bilingual** | English and Bahasa Indonesia, switchable in-app. Dates, categories, and exported reports follow the selected language. |
 
 ---
 
