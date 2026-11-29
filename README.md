@@ -4,9 +4,11 @@
 
 <h1>WALLETZ</h1>
 
-<p><strong>Offline multi-pocket personal finance tracker for Android.</strong></p>
-
-<p>Built with Kotlin, Jetpack Compose, and Room (SQLite) for daily expense logging without accounts, cloud sync, or bank APIs.</p>
+<p align="center">
+    <strong>Offline multi-pocket personal finance tracker for Android.</strong>
+    <br />
+    <em>Built with Kotlin, Jetpack Compose, and Room (SQLite) for daily expense logging without accounts, cloud sync, or bank APIs.</em>
+</p>
 
 <p>
   <a href="https://developer.android.com"><img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024--35)-000000?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+" /></a>
