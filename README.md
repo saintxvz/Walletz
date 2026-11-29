@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/logo.png" width="220" height="220" alt="Walletz Logo" style="border-radius: 22%">
+<img src="images/logo.png" width="220" height="220" alt="Walletz Logo">
 
 <h1>WALLETZ</h1>
 
