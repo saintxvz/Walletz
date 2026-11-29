@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="images/logo.png" width="220" height="220" alt="Walletz Logo">
+<img src="images/logo.png" width="170" height="170" alt="Walletz Logo">
 
-<h1>WALLETZ</h1>
+<h2>WALLETZ</h2>
 
 <p><strong>Offline multi-pocket personal finance tracker for Android.</strong></p>
 
