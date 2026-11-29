@@ -14,7 +14,7 @@
   <a href="https://developer.android.com/jetpack/compose"><img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-000000?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" /></a>
   <a href="https://developer.android.com/training/data-storage/room"><img src="https://img.shields.io/badge/Room-2.6.1-000000?style=for-the-badge&logo=sqlite&logoColor=white" alt="Room 2.6.1" /></a>
   <img src="https://img.shields.io/badge/Network-Offline-000000?style=for-the-badge&logo=airplane&logoColor=white" alt="Offline" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-All_Rights_Reserved-000000?style=for-the-badge&logo=shield&logoColor=white" alt="All Rights Reserved" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-EULA-000000?style=for-the-badge&logo=shield&logoColor=white" alt="All Rights Reserved" /></a>
   <a href="https://www.virustotal.com/gui/file/88101b193b457d386a272c178f88788f5473dae2e15ab089741da616a230808f"><img src="https://img.shields.io/badge/VirusTotal-SAFE-000000?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal scan" /></a>
   <img src="https://img.shields.io/badge/Language-EN_%7C_ID-000000?style=for-the-badge&logo=googletranslate&logoColor=white" alt="English &amp; Indonesia" />
 </p>
