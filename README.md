@@ -2,7 +2,7 @@
 
 <img src="images/logo.png" width="200" height="200" alt="Walletz Logo">
 
-<h2>WALLETZ</h2>
+<h1>WALLETZ</h1>
 
 <p><strong>Offline multi-pocket personal finance tracker for Android.</strong></p>
 
