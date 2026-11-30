@@ -11,13 +11,13 @@
 </p>
 
 <p>
-  <a href="https://developer.android.com"><img src="https://img.shields.io/badge/Android-7.0%2B%20-000000?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+" /></a>
-  <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-2.0.21-000000?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin 2.0.21" /></a>
-  <a href="https://developer.android.com/jetpack/compose"><img src="https://img.shields.io/badge/Compose-Material%203-000000?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose, Material 3" /></a>
+  <a href="https://developer.android.com"><img src="https://img.shields.io/badge/Android-7.0%2B%20-000000?style=for-the-badge&logo=android&logoColor=000000&labelColor=3DDC84" alt="Android 7.0+" /></a>
+  <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-2.0.21-000000?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=7F52FF" alt="Kotlin 2.0.21" /></a>
+  <a href="https://developer.android.com/jetpack/compose"><img src="https://img.shields.io/badge/Compose-Material%203-000000?style=for-the-badge&logo=jetpackcompose&logoColor=white&labelColor=4285F4" alt="Jetpack Compose, Material 3" /></a>
   <a href="https://developer.android.com/training/data-storage/room"><img src="https://img.shields.io/badge/Room-2.6.1-000000?style=for-the-badge&logo=sqlite&logoColor=white" alt="Room 2.6.1" /></a>
-  <img src="https://img.shields.io/badge/Network-Offline-000000?style=for-the-badge&logo=airplane&logoColor=white" alt="Offline" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-EULA-000000?style=for-the-badge&logo=shield&logoColor=white" alt="All Rights Reserved" /></a>
-  <a href="https://www.virustotal.com/gui/file/88101b193b457d386a272c178f88788f5473dae2e15ab089741da616a230808f"><img src="https://img.shields.io/badge/VirusTotal-SAFE-000000?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal scan" /></a>
+  <img src="https://img.shields.io/badge/Network-Offline-000000?style=for-the-badge" alt="Offline" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-EULA-000000?style=for-the-badge" alt="All Rights Reserved" /></a>
+  <a href="https://www.virustotal.com/gui/file/88101b193b457d386a272c178f88788f5473dae2e15ab089741da616a230808f"><img src="https://img.shields.io/badge/VirusTotal-SAFE-000000?style=for-the-badge&logo=virustotal&logoColor=000000&labelColor=3DDC84" alt="VirusTotal scan" /></a>
   <img src="https://img.shields.io/badge/Language-EN_%7C_ID-000000?style=for-the-badge&logo=googletranslate&logoColor=white" alt="English &amp; Indonesia" />
 </p>
 
